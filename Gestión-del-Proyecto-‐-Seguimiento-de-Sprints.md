@@ -27,32 +27,71 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 - [X] Definición del alcance del proyecto
 - [X] Planificación del proyecto
 - [X] Análisis de Requisitos
-- [ ] Boceto inicial del juego
-- [ ] Redacción de memoria
+- [X] Boceto inicial del juego
+- [X] Redacción de memoria
 
 
-**Observaciones sobre los cambios de la panificación **  
+ Objetivo | Observaciones |
+|----------|--------------|
+| Definición del alcance del proyecto | Se completó correctamente. |
+| Planificación del proyecto | Planificación realista. |
+| Análisis de requisitos | Bien  |
+| Boceto inicial del juego | Correcto. |
+| Redacción de memoria | Ligeras mejoras como el incluir pies de foto en todas las imágenes o mejorar mas la biografía o En el estado de arte, al hablar de los referentes, he echado en falta una tabla donde compares aspectos de estos juegos y qué extraes de ellos para el tuyo. |
 
-| Objetivo |  Observaciones |
-|----------|---------------|
-| Definición del alcance del proyecto|  |  |
+---
 
+## 2. Feedback del tutor
 
-### 2. Feedback del tutor
+* La Introducción y justificación establecen de forma clara qué quieres hacer.
+* Los objetivos son claros y asumibles. Describes bien qué tipo de experiencia quieres para el jugador y qué quieres conseguir con el trabajo. 
+* Tan solo ha faltado, si lo consideras oportuno, incluir objetivos secundrios no imprescindibles. 
+* Justificas muy bien, desde el apartado 1.3, el uso de Unity, su impacto, sus iniciativas, etc. Y, como te dije, describes muy bien la importancia, y trabajo imposible de llevar a cabo, que requiere hacer un estudio sobre la accesibilidad en un videojuego. 
+* Nada que comentar de la metodología y planificación. 
+* En el estado de arte, al hablar de los referentes, he echado en falta una tabla donde compares aspectos de estos juegos y qué extraes de ellos para el tuyo. Y si incluyes alguno más, mejor, pero no es necesario. 
+* Aspectos formales: piensa en incluir pies de foto en todas las imágenes indicando de qué se trata, así como la fuente. 
+* Hay aspectos que no puedo evaluarlos ahora porque la plantilla no me deja, pero que sepas que estas adelantando bastante trabajo. Bien hecho. 
+* En el texto tienes que indicar las fuentes que has utilizado para escribir. Es decir, hay muchos puntos donde has utilizado artículos, webs, etc. para informarte y no lo indicas directamente. Por ejemplo, en el apartado 1.3 me ha faltado incluir algún tipo de referencia utilizada para escribirlo, lo mismo en el estado del arte. Aunque no sea un aspecto con mucho peso, tiene un impacto sobre la nota, y sobre la valoración general. Cuanto más cuidados estén estos aspectos secundarios, mejor.
+* Piensa que no es suficiente con indicarlos en la bibliografía. Y esta debe seguir un estilo de citación que puede ser Vancouver o APA, como se indica en el enunciado de la PEC1. Se debe mantener uno mismo en todo el trabajo y el modo de citación, tanto en el texto como en la biografía debe ser el adecuado. En muchos casos se espera a las revisiones finales para hacer esto, pero mi consejo es hacerlo desde el principio, así eliminas mucho trabajo. Si necesitas algo de guía con esto, me lo comentas. 
+* Por lo demás, el trabajo que has hecho hasta el momento es estupendo. 
+---
 
-| Comentario | Acción a realizar |
-|------------|-----------------|
-|  |  |
-
-### 3. Ajustes / Acciones a implementar
+## 3. Ajustes / Acciones a implementar
 
 | Área afectada | Acción propuesta | Responsable | Fecha estimada |
 |---------------|----------------|------------|----------------|
-|  |  |  |  |
+| Estado del arte | Crear tabla comparativa de juegos y el mío  | Tiberiu | Sprint 2 |
+| Documentación | Añadir pies de imagen | Tiberiu | Sprint 2 |
+| Bibliografía | Aplicar formato APA o Vancouver | Tiberiu | Sprint 2 |
+| Citación | Insertar referencias en el texto | Tiberiu | Sprint 2 |
 
-### 4. Observaciones adicionales
+---
 
--  
+## 4. Observaciones adicionales
+
+- El sprint se ha completado con éxito y cumple los objetivos principales.  
+- El feedback del tutor es positivo.  
+- Se identifican mejoras principalmente en aspectos académicos como el formato.  
+- No hay bloqueos técnicos, pero sí pequeños cabios para realizarse en la documentación  en el siguiente sprint.  
+
+---
+
+## 5. Sprint Retrospective
+
+**Qué ha ido bien**  
+- Buena planificación inicial  
+- Objetivos claros y alcanzables  
+- Feedback positivo del tutor  
+
+**Qué no ha ido bien**  
+- Falta de citación desde el inicio  
+- Aplicar normas APA
+- En el estado del arte añadir una tabla donde se compara aspectos de los juegos seleccionados  y qué extrae de ellos para el juego a crear  
+
+**Qué mejorar en el siguiente sprint**  
+- Aplicar normas APA desde el principio  
+- Añadir más análisis comparativo de juegos 
+
 
 ---
 
@@ -62,9 +101,9 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 **Objetivos del sprint:**
 
-- [ ] Configurar proyecto en Unity.  
-- [ ] Crear escena inicial y menú principal.  
-- [ ] Implementar movimiento básico del jugador.  
+- [X] Configurar proyecto en Unity.  
+- [X] Crear escena inicial y menú principal.  
+- [X] Implementar movimiento básico del jugador.  
 
 **¿Se cumplieron los objetivos?**  
 
@@ -99,8 +138,8 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 **Objetivos del sprint:**
 
 - [ ] Crear sistema de mapas desde ficheros externos.  
-- [ ] Implementar transición entre niveles.  
-- [ ] Configurar biomas visuales por nivel.  
+- [X] Implementar transición entre niveles.  
+- [X] Configurar biomas visuales por nivel.  
 
 **¿Se cumplieron los objetivos?**  
 
