@@ -121,16 +121,16 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 ### 2. Feedback del tutor
 
-#### 🔹 Aspectos técnicos y de desarrollo
+#### Aspectos técnicos y de desarrollo
 - Se detecta falta de animaciones en el movimiento del jugador.
 - Problemas de visibilidad en los proyectiles (shurikens).
 - La interfaz presenta elementos borrosos, probablemente debido a un filtro de textura inadecuado (se recomienda usar Point/Sharp).
 
-#### 🔹 Aspectos de diseño y arte
+#### Aspectos de diseño y arte
 - Se recomienda utilizar una tipografía más acorde al estilo visual del juego.
 - Mejorar la coherencia visual general del proyecto.
 
-#### 🔹Aspectos de documentación
+#### Aspectos de documentación
 - Las referencias bibliográficas siguen siendo algo escasas, aunque es un aspecto secundario en esta fase del proyecto.
 - Es necesario mantener una progresión constante en la mejora de las citas y bibliografía.
 
@@ -193,39 +193,50 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 ## Sprint 3 – Sistema de mapas y niveles
 
+---
+
 ### 1. Sprint Planning
 
 **Objetivos del sprint:**
 
-- [X] Crear sistema de mapas desde ficheros externos.  
-- [X] Implementar transición entre niveles.  
-- [X] Configurar biomas visuales por nivel.  
+- [x] Crear sistema de mapas desde ficheros externos  
+- [x] Implementar transición entre niveles  
+- [x] Configurar biomas visuales por nivel  
 
-**¿Se cumplieron los objetivos?**  
+---
 
-| Objetivo | Cumplido (Sí/No) | Observaciones |
-|----------|-----------------|---------------|
-| Sistema de mapas |  si |  |
-| Transición de niveles |  si |  |
-| Biomas por nivel | si  |  |
+### ¿Se cumplieron los objetivos?
+
+| Objetivo | Cumplido | Observaciones |
+|----------|----------|---------------|
+| Sistema de mapas | Sí | Implementado correctamente mediante ficheros externos |
+| Transición de niveles | Sí | Funcionamiento correcto entre escenas/niveles |
+| Biomas por nivel | Sí | Aplicados y diferenciados visualmente |
+
+---
 
 ### 2. Feedback del tutor
 
 | Comentario | Acción a realizar |
-|------------|-----------------|
-Los cambios que introduces me parecen a mejor, más adecuados para lo que quieres hacer y describes muy bien el motivo de estos cambios. 
+|------------|------------------|
+| Los cambios realizados son positivos y más adecuados para el tipo de proyecto planteado | Continuar en esta línea de mejora, manteniendo coherencia entre diseño y mecánicas |
 
+---
 
 ### 3. Ajustes / Acciones a implementar
 
 | Área afectada | Acción propuesta | Responsable | Fecha estimada |
-|---------------|----------------|------------|----------------|
-Avasar para la proxima entrega hacer los cabios mecionados en la pec2 y entregar una  build jugable para la proxima entrega 
+|---------------|----------------|-------------|----------------|
+| Desarrollo | Avanzar en la implementación de mejoras indicadas en la PEC2 | Tiberiu | Sprint 4 |
+| Entregable | Preparar una build jugable para la siguiente entrega | Tiberiu | Sprint 4 |
+| Documentación | Incrementar progresivamente las referencias bibliográficas en el documento | Tiberiu | Sprint 3 |
+
+---
 
 ### 4. Observaciones adicionales
 
--  
-
+- Las decisiones tomadas en esta fase son coherentes con el diseño planteado inicialmente.
+- El siguiente paso clave será la consolidación del proyecto en una **versión jugable estable (build)** para evaluación.
 ---
 
 ## Sprint 4 – Enemigos e IA
