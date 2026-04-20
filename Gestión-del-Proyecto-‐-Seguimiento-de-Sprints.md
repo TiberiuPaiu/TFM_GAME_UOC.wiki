@@ -97,32 +97,50 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 ## Sprint 2 – Sistema base del juego
 
+---
+
 ### 1. Sprint Planning
 
 **Objetivos del sprint:**
 
-- [X] Configurar proyecto en Unity.  
-- [X] Crear escena inicial y menú principal.  
-- [X] Implementar movimiento básico del jugador.  
+- [x] Configurar proyecto en Unity  
+- [x] Crear escena inicial y menú principal  
+- [x] Implementar movimiento básico del jugador  
 
-**¿Se cumplieron los objetivos?**  
+---
+
+### ¿Se cumplieron los objetivos?
 
 | Objetivo | Cumplido | Observaciones |
-|----------|----------|--------------|
-| Configuración del proyecto | Sí | Proyecto Unity funcional |
-| Escena y menú | Sí | Menú operativo |
-| Movimiento jugador | Sí | Funcional |
+|----------|----------|---------------|
+| Configuración del proyecto | Sí | Proyecto Unity funcional correctamente estructurado |
+| Escena y menú | Sí | Menú principal operativo y funcional |
+| Movimiento del jugador | Sí | Implementado correctamente, pendiente de mejoras visuales |
 
 ---
 
 ### 2. Feedback del tutor
 
+#### 🔹 Aspectos técnicos y de desarrollo
 - Se detecta falta de animaciones en el movimiento del jugador.
 - Problemas de visibilidad en los proyectiles (shurikens).
-- Se recomienda buscar una tipografía más adecuada al estilo visual del juego.
-- Los elementos de la interfaz aparecen borrosos, posiblemente debido al filtro de textura aplicado (se recomienda usar filtro Point/Sharp para mejorar la nitidez).
+- La interfaz presenta elementos borrosos, probablemente debido a un filtro de textura inadecuado (se recomienda usar Point/Sharp).
 
----
+#### 🔹 Aspectos de diseño y arte
+- Se recomienda utilizar una tipografía más acorde al estilo visual del juego.
+- Mejorar la coherencia visual general del proyecto.
+
+#### 🔹Aspectos de documentación
+- Las referencias bibliográficas siguen siendo algo escasas, aunque es un aspecto secundario en esta fase del proyecto.
+- Es necesario mantener una progresión constante en la mejora de las citas y bibliografía.
+
+####  Observaciones positivas del tutor
+- Los cambios solicitados en la primera entrega han sido correctamente aplicados, especialmente en el **estado del arte**, que ahora es más claro y estructurado.
+- La inclusión de la tabla comparativa mejora significativamente la comprensión de los referentes utilizados.
+- El desarrollo de los apartados 3 y 4 es completo y está bien trabajado.
+- La planificación general del proyecto es adecuada y coherente con el nivel de avance actual.
+- No se detectan problemas técnicos relevantes en esta fase.
+
 
 ### 3. Ajustes / Acciones a implementar
 
@@ -132,6 +150,7 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 | Visual | Cambiar el color de los proyectiles para mejorar su visibilidad | Tiberiu | Sprint 3 |
 | UI | Sustituir la tipografía por una más acorde al estilo del juego | Tiberiu | Sprint 3 |
 | UI | Ajustar el filtro de las texturas de la interfaz a Point/Sharp para mejorar la nitidez | Tiberiu | Sprint 3 |
+| Documentación | Incrementar progresivamente las referencias bibliográficas en el documento | Tiberiu | Sprint 3 |
 
 ---
 
@@ -140,6 +159,8 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 - Se han aplicado los cambios indicados en la primera entrega, especialmente en el **estado del arte**, el cual ahora presenta una estructura más clara y comprensible.
 - La inclusión de la tabla comparativa mejora significativamente la interpretación de las referencias y la inspiración del proyecto.
 - El sistema base del juego está correctamente implementado y constituye una base sólida para la siguiente fase de desarrollo.
+- Los principales aspectos de mejora se centran en la memoria .
+
 
 ---
 
@@ -168,6 +189,7 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 - Ajustar el diseño visual de los proyectiles para mejorar su legibilidad durante el juego.
 - Cambiar la tipografía por una más acorde al estilo artístico del proyecto.
 - Mejorar la nitidez la interfaz de usuario.
+- Continuar mejorando la documentación y referencias académicas.
 
 ## Sprint 3 – Sistema de mapas y niveles
 
@@ -183,21 +205,22 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 | Objetivo | Cumplido (Sí/No) | Observaciones |
 |----------|-----------------|---------------|
-| Sistema de mapas |  |  |
-| Transición de niveles |  |  |
-| Biomas por nivel |  |  |
+| Sistema de mapas |  si |  |
+| Transición de niveles |  si |  |
+| Biomas por nivel | si  |  |
 
 ### 2. Feedback del tutor
 
 | Comentario | Acción a realizar |
 |------------|-----------------|
-|  |  |
+Los cambios que introduces me parecen a mejor, más adecuados para lo que quieres hacer y describes muy bien el motivo de estos cambios. 
+
 
 ### 3. Ajustes / Acciones a implementar
 
 | Área afectada | Acción propuesta | Responsable | Fecha estimada |
 |---------------|----------------|------------|----------------|
-|  |  |  |  |
+Avasar para la proxima entrega hacer los cabios mecionados en la pec2 y entregar una  build jugable para la proxima entrega 
 
 ### 4. Observaciones adicionales
 
