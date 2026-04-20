@@ -107,29 +107,67 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 **¿Se cumplieron los objetivos?**  
 
-| Objetivo | Cumplido (Sí/No) | Observaciones |
-|----------|-----------------|---------------|
-| Configurar proyecto |  |  |
-| Escena inicial y menú |  |  |
-| Movimiento jugador |  |  |
+| Objetivo | Cumplido | Observaciones |
+|----------|----------|--------------|
+| Configuración del proyecto | Sí | Proyecto Unity funcional |
+| Escena y menú | Sí | Menú operativo |
+| Movimiento jugador | Sí | Funcional |
+
+---
 
 ### 2. Feedback del tutor
 
-| Comentario | Acción a realizar |
-|------------|-----------------|
-|  |  |
+- Se detecta falta de animaciones en el movimiento del jugador.
+- Problemas de visibilidad en los proyectiles (shurikens).
+- Se recomienda buscar una tipografía más adecuada al estilo visual del juego.
+- Los elementos de la interfaz aparecen borrosos, posiblemente debido al filtro de textura aplicado (se recomienda usar filtro Point/Sharp para mejorar la nitidez).
+
+---
 
 ### 3. Ajustes / Acciones a implementar
 
 | Área afectada | Acción propuesta | Responsable | Fecha estimada |
-|---------------|----------------|------------|----------------|
-|  |  |  |  |
+|---------------|----------------|-------------|----------------|
+| Animación | Revisar e implementar correctamente todas las animaciones del jugador | Tiberiu | Sprint 3 |
+| Visual | Cambiar el color de los proyectiles para mejorar su visibilidad | Tiberiu | Sprint 3 |
+| UI | Sustituir la tipografía por una más acorde al estilo del juego | Tiberiu | Sprint 3 |
+| UI | Ajustar el filtro de las texturas de la interfaz a Point/Sharp para mejorar la nitidez | Tiberiu | Sprint 3 |
+
+---
 
 ### 4. Observaciones adicionales
 
--  
+- Se han aplicado los cambios indicados en la primera entrega, especialmente en el **estado del arte**, el cual ahora presenta una estructura más clara y comprensible.
+- La inclusión de la tabla comparativa mejora significativamente la interpretación de las referencias y la inspiración del proyecto.
+- El sistema base del juego está correctamente implementado y constituye una base sólida para la siguiente fase de desarrollo.
 
 ---
+
+## 5. Sprint Retrospective
+
+---
+
+### Qué ha ido bien
+
+- El desarrollo del sistema base del juego ha avanzado correctamente y sin bloqueos técnicos importantes.
+- La implementación del movimiento del jugador y la estructura inicial del proyecto en Unity ha sido estable.
+- Se ha recibido feedback útil del tutor que permite mejorar aspectos visuales y de experiencia de usuario.
+- El proyecto cuenta ya con una base funcional sólida sobre la que seguir construyendo.
+
+---
+
+### Qué no ha ido bien
+
+- El sistema de animaciones del jugador  requiere mejoras.
+- La interfaz de usuario presenta problemas de nitidez .
+---
+
+### Qué mejorar en el siguiente sprint
+
+- Implementar correctamente todas las animaciones del personaje para mejorar la sensación de movimiento.
+- Ajustar el diseño visual de los proyectiles para mejorar su legibilidad durante el juego.
+- Cambiar la tipografía por una más acorde al estilo artístico del proyecto.
+- Mejorar la nitidez la interfaz de usuario.
 
 ## Sprint 3 – Sistema de mapas y niveles
 
@@ -137,7 +175,7 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 **Objetivos del sprint:**
 
-- [ ] Crear sistema de mapas desde ficheros externos.  
+- [X] Crear sistema de mapas desde ficheros externos.  
 - [X] Implementar transición entre niveles.  
 - [X] Configurar biomas visuales por nivel.  
 
