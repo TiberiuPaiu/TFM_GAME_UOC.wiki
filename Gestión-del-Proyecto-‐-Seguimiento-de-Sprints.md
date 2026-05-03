@@ -245,9 +245,9 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 **Objetivos del sprint:**
 
-- [ ] Generar enemigos en puntos distintos del mapa.  
-- [ ] Implementar IA básica de ataque hacia el jugador.  
-- [ ] Configurar daño recibido por jugador y enemigos.  
+- [X] Generar enemigos en puntos distintos del mapa.  
+- [X] Implementar IA básica de ataque hacia el jugador.  
+- [X] Configurar daño recibido por jugador y enemigos.  
 
 **¿Se cumplieron los objetivos?**  
 
@@ -281,9 +281,9 @@ Este documento contiene la planificación, revisión y retrospectiva de cada spr
 
 **Objetivos del sprint:**
 
-- [ ] Crear el boss final en el centro del mapa.  
-- [ ] Implementar ataques de proyectiles variados.  
-- [ ] Configurar barra de vida del boss.  
+- [X] Crear el boss final en el centro del mapa.  
+- [X] Implementar ataques de proyectiles variados.  
+- [X] Configurar barra de vida del boss.  
 
 **¿Se cumplieron los objetivos?**  
 
